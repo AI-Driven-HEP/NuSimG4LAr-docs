@@ -1,0 +1,55 @@
+site_name: NuSimG4LAr
+site_description: Documentation for GENIE-based neutrino simulations with Geant4 in liquid argon.
+site_author: AI-Driven-HEP
+
+site_url: https://ai-driven-hep.github.io/NuSimG4LAr-docs/
+
+repo_url: https://github.com/AI-Driven-HEP/NuSimG4LAr-docs
+repo_name: AI-Driven-HEP / NuSimG4LAr-docs
+
+theme:
+  name: material
+  language: en
+
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+
+nav:
+  - Home: index.md
