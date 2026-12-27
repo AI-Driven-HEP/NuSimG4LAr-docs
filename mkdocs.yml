@@ -1,3 +1,4 @@
+
 site_name: NuSimG4LAr
 site_description: Documentation for GENIE-based neutrino simulations with Geant4 in liquid argon.
 site_author: AI-Driven-HEP
@@ -53,3 +54,29 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+
+  - Introduction:
+      - Project Overview: introduction/overview.md
+      - Simulation Workflow: introduction/workflow.md
+
+  - Getting Started:
+      - Requirements: getting-started/requirements.md
+      - Environment Setup: getting-started/environment.md
+      - Building the Project: getting-started/building.md
+      - First Simulation Run: getting-started/first-run.md
+
+  - Simulation:
+      - GENIE Input Data: simulation/input-data.md
+      - Running a Single Simulation: simulation/single-run.md
+      - Batch Simulations: simulation/batch-runs.md
+      - Simulation Outputs: simulation/outputs.md
+
+  - Analysis:
+      - CSV Data Analysis: analysis/csv-data.md
+      - Particle Tracking: analysis/tracking.md
+      - Visualization: analysis/visualization.md
+
+  - Reference:
+      - Command Reference: reference/commands.md
+      - Troubleshooting: reference/troubleshooting.md
+      - Source Code Organization: reference/source-files.md
